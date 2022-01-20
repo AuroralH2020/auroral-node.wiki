@@ -25,5 +25,5 @@ Docker-compose is the preferred deployment method
 <div align="right">
 <a href="https://github.com/AuroralH2020/auroral-node/wiki/Node-nodeLauncher">⬅️</a>
 <div align="right">
-<a href="https://github.com/AuroralH2020/auroral-node/wiki/Node-manual-configuration">➡️</a>
+<a href="https://github.com/AuroralH2020/auroral-node/wiki/Node-configuration">➡️</a>
 </div>
