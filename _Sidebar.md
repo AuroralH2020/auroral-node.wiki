@@ -2,7 +2,7 @@
 2. [Node installation](https://github.com/AuroralH2020/auroral-node/wiki/Node-installation)
     * [Requirements](https://github.com/AuroralH2020/auroral-node/wiki/Node-requirements)
     * [Node components](https://github.com/AuroralH2020/auroral-node/wiki/Node-components)
-    * [Installation using script](https://github.com/AuroralH2020/auroral-node/wiki/Node-nodeLauncher)
+    * [Installation using script](https://github.com/AuroralH2020/auroral-node/wiki/Node-script-installation)
     * [Manual installation ](https://github.com/AuroralH2020/auroral-node/wiki/Node-manual-installation)
     * [Configuration](https://github.com/AuroralH2020/auroral-node/wiki/Node-configuration)
     * [Troubleshooting](https://github.com/AuroralH2020/auroral-node/wiki/Node-troubleshooting)
