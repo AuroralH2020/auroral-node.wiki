@@ -1,5 +1,4 @@
 
-## Node components ##
 Node contains multiple components:
 - **AURORAL agent [REQUIRED]**
   - Custom component that hande all API requests and contains all logic.
@@ -20,8 +19,11 @@ Node contains multiple components:
 
 WoT, DLT and adapter are under development and are not enabled or included by default.
 
+
+TODO describe docker-compose files (after WoT changes)
+
 <div align="right">
 <a href="https://github.com/AuroralH2020/auroral-node/wiki/Node-requirements">⬅️</a>
 <div align="right">
-<a href="https://github.com/AuroralH2020/auroral-node/wiki/Node-nodeLauncher">➡️</a>
+<a href="https://github.com/AuroralH2020/auroral-node/wiki/Node-script-installation">➡️</a>
 </div>

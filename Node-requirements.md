@@ -1,6 +1,4 @@
 
-## Requirements ##
-
 ### Software requirements: ###
 - Docker
 - docker-compose

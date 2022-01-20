@@ -1,6 +1,5 @@
-## Manual installation ##
 There is script *nodeLauncher.sh* for simplifying installation. It will asks you questions and fill *.env* file properly. 
-Based on you answers proper components will be activated. If you change your decision later, you can change these settings manually **TODO link section configuration**
+Based on you answers proper components will be activated. If you change your decision later, you can change these settings manually in <a href="https://github.com/AuroralH2020/auroral-node/wiki/Node-configuration">Node configuration</a>
 
 ### Usefull parameters ###
 There are multiple parameters which are described in scripts help:

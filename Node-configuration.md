@@ -1,4 +1,3 @@
-## Configuration ##
 
 Behavior of node could be changed by tweaking configurations stored in *.env* file. 
 Here are described parameters, which could be changed by user:

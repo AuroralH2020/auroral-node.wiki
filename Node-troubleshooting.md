@@ -1,4 +1,3 @@
-## Trobleshooting ##
 - message `Warn UNAUTHORIZED`
     - Check that correct AGID is in GatewayConfig.xml and .env file
     - Check that gateway/keystore/platform-pubkey.pem is properly copied to Auroral NM 

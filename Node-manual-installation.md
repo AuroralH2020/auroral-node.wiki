@@ -1,4 +1,3 @@
-## Manual installation ##
 
 The node can be configured and run following the instructions below:
 
@@ -14,16 +13,16 @@ Docker-compose is the preferred deployment method
     - Go to Neighbourhood Manager -> Access Point section
     - Click on the *KEY* button next to your Access Point
     - Replace the contents with your *platform-pubkey.pem*. Copy all text including initial and final headers.
-5.  Copy proper docker-compose image from docker-compose folder. **TODO** link to possibilities
+5.  Copy proper docker-compose image from docker-compose folder. Described in <a href="https://github.com/AuroralH2020/auroral-node/wiki/Node-components">Node components</a>
 6.  Create folders *agent/imports* and *agent/exports* under root folder [OPTIONAL]
     - mkdir agent
     - mkdir imports exports
     - Necessary backup and restore functionality using filesystem.
-7.  Configure an adapter (configuration is described in **TODO LINK** )
+7.  Configure an adapter (configuration is described in <a href="https://github.com/AuroralH2020/auroral-node/wiki/Node-configuration">Node configuration</a>)
 8.  Run *docker-compose up -d*
 
 <div align="right">
-<a href="https://github.com/AuroralH2020/auroral-node/wiki/Node-nodeLauncher">⬅️</a>
+<a href="https://github.com/AuroralH2020/auroral-node/wiki/Node-script-installation">⬅️</a>
 <div align="right">
 <a href="https://github.com/AuroralH2020/auroral-node/wiki/Node-configuration">➡️</a>
 </div>
