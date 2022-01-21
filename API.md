@@ -73,6 +73,4 @@ For communication with node agent there is prepared API. It is described in docs
 #### POST
 <div align="right">
 <a href="https://github.com/AuroralH2020/auroral-node/wiki/Node-manual-configuration">⬅️</a>
-<div align="right">
-<a href="https://github.com/AuroralH2020/auroral-node/wiki/Node-agentApi">➡️</a>
 </div>
