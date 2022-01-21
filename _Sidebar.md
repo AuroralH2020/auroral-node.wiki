@@ -6,4 +6,4 @@
     * [Manual installation ](https://github.com/AuroralH2020/auroral-node/wiki/Node-manual-installation)
     * [Configuration](https://github.com/AuroralH2020/auroral-node/wiki/Node-configuration)
     * [Troubleshooting](https://github.com/AuroralH2020/auroral-node/wiki/Node-troubleshooting)
-3. [Agent API - Swagger](https://github.com/AuroralH2020/auroral-node/wiki/API)
+3. [Agent API](https://github.com/AuroralH2020/auroral-node/wiki/API)
