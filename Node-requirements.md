@@ -19,6 +19,5 @@ Each used docker image support these architectures:
 
 <div align="right">
 <a href="https://github.com/AuroralH2020/auroral-node/wiki/Node-installation">⬅️</a>
-<div align="right">
 <a href="https://github.com/AuroralH2020/auroral-node/wiki/Node-components">➡️</a>
 </div>
