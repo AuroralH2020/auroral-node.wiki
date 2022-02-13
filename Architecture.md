@@ -9,5 +9,6 @@ In the image below we can see the architecture of the platform, which has three 
 ![Platform Architecture](https://blog.bavenir.eu/images/architecture/Platform_Arch.png "Platform Architecture")
 
 <div align="right">
+<a href="https://github.com/AuroralH2020/auroral-node/wiki">⬅️</a>
 <a href="https://github.com/AuroralH2020/auroral-node/wiki/Node-overview">➡️</a>
 </div>
