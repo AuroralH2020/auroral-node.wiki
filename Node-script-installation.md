@@ -16,7 +16,7 @@ There are multiple parameters which are described in scripts help:
 - `./nodeLauncher.sh -d  <username>` delete user credentials 
 
 <div align="right">
-<a href="https://github.com/AuroralH2020/auroral-node/wiki/Node-components">⬅️</a>
+<a href="https://github.com/AuroralH2020/auroral-node/wiki/Node-requirements">⬅️</a>
 <div align="right">
 <a href="https://github.com/AuroralH2020/auroral-node/wiki/Node-manual-installation">➡️</a>
 </div>
