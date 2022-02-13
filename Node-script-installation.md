@@ -20,6 +20,5 @@ Enables the migration of the node to a different machine or just to keep your da
 
 <div align="right">
 <a href="https://github.com/AuroralH2020/auroral-node/wiki/Node-requirements">⬅️</a>
-<div align="right">
 <a href="https://github.com/AuroralH2020/auroral-node/wiki/Node-manual-installation">➡️</a>
 </div>
