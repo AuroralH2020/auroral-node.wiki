@@ -15,5 +15,5 @@ There is an instance of the AURORAL cloud platform deployed, that can be used by
 </div>
 
 <div align="right">
-<a href="https://github.com/AuroralH2020/auroral-node/wiki/Node-installation">➡️</a>
+<a href="https://github.com/AuroralH2020/auroral-node/wiki/Architecture">➡️</a>
 </div>
