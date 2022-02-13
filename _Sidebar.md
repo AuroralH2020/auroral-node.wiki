@@ -1,6 +1,6 @@
 1. [Home](https://github.com/AuroralH2020/auroral-node/wiki/Home)
 2. [Architecture](https://github.com/AuroralH2020/auroral-node/wiki/Architecture)
-    * [Overview](https://github.com/AuroralH2020/auroral-node/wiki/Arch-Overview)
+    * [Overview](https://github.com/AuroralH2020/auroral-node/wiki/Node-overview)
     * [Node components](https://github.com/AuroralH2020/auroral-node/wiki/Node-components)
 3. [Node installation](https://github.com/AuroralH2020/auroral-node/wiki/Node-installation)
     * [Requirements](https://github.com/AuroralH2020/auroral-node/wiki/Node-requirements)
