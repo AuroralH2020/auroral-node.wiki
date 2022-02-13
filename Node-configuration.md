@@ -42,6 +42,5 @@ Here are described parameters, which could be changed by user:
 
 <div align="right">
 <a href="https://github.com/AuroralH2020/auroral-node/wiki/Node-manual-installation">⬅️</a>
-<div align="right">
 <a href="https://github.com/AuroralH2020/auroral-node/wiki/Node-troubleshooting">➡️</a>
 </div>
