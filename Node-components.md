@@ -23,7 +23,8 @@ WoT, DLT and adapter are under development and are not enabled or included by de
 TODO describe docker-compose files (after WoT changes)
 
 <div align="right">
-<a href="https://github.com/AuroralH2020/auroral-node/wiki/Node-requirements">⬅️</a>
+<a href="https://github.com/AuroralH2020/auroral-node/wiki/Node-overview">⬅️</a>
+</div>
 <div align="right">
-<a href="https://github.com/AuroralH2020/auroral-node/wiki/Node-script-installation">➡️</a>
+<a href="https://github.com/AuroralH2020/auroral-node/wiki/Node-installation">➡️</a>
 </div>
