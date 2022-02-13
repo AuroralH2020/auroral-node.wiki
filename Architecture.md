@@ -1,5 +1,3 @@
-## Architecture
-
 This section presents a general view of the AURORAL Platform architecture, focusing on the Node and its software components.
 
 In the image below we can see the architecture of the platform, which has three main blocks:
@@ -8,4 +6,4 @@ In the image below we can see the architecture of the platform, which has three 
 * The distributed ledger; which is used to store security rules that can be later accesses by the Nodes.
 * The nodes; which are installed by each AURORAL user and connect their infrastructures with AURORAL. 
 
-![Node Architecture](https://blog.bavenir.eu/images/architecture/Platform_Arch.png "Platform Architecture")
+![Platform Architecture](https://blog.bavenir.eu/images/architecture/Platform_Arch.png "Platform Architecture")
