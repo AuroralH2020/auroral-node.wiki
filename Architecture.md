@@ -7,3 +7,7 @@ In the image below we can see the architecture of the platform, which has three 
 * The nodes; which are installed by each AURORAL user and connect their infrastructures with AURORAL. 
 
 ![Platform Architecture](https://blog.bavenir.eu/images/architecture/Platform_Arch.png "Platform Architecture")
+
+<div align="right">
+<a href="https://github.com/AuroralH2020/auroral-node/wiki/Node-architecture">➡️</a>
+</div>
