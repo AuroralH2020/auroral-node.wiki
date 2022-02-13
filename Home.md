@@ -4,11 +4,15 @@
 
 ## Documentation for developers who intend to deploy an AURORAL client
 
-This documentation describes who to initialise and run an AURORAL Node, it's configuration possibilities, connection to adapters and basic troubleshooting.
+This is the technical documentation for the AURORAL Node. It describes who to initialise and run an AURORAL Node, it's configuration possibilities, connection to adapters and basic troubleshooting.
 
-There is an instance of the AURORAL platform deployed, that can be used by the AURORAL consortium or authorised members.
+As a preamble, there is a section describing the architecture too and more content will be coming in future releases.
 
-[AURORAL PLATFORM](https://auroral.dev.bavenir.eu)
+There is an instance of the AURORAL cloud platform deployed, that can be used by the AURORAL consortium or authorised members for testing their nodes.
+
+<div align="center">
+<a href="https://auroral.dev.bavenir.eu"><b>AURORAL PLATFORM</b></a>
+</div>
 
 <div align="right">
 <a href="https://github.com/AuroralH2020/auroral-node/wiki/Node-installation">➡️</a>
