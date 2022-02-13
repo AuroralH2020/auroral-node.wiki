@@ -5,6 +5,6 @@ For simplifying the use of the AURORAL client and the connection to the platform
 Please follow the next steps
 
 <div align="right">
-<a href="https://github.com/AuroralH2020/auroral-node/wiki/">⬅️</a>
+<a href="https://github.com/AuroralH2020/auroral-node/wiki/Node-components">⬅️</a>
 <a href="https://github.com/AuroralH2020/auroral-node/wiki/Node-requirements">➡️</a>
 </div>
