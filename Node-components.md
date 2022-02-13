@@ -24,7 +24,5 @@ TODO describe docker-compose files (after WoT changes)
 
 <div align="right">
 <a href="https://github.com/AuroralH2020/auroral-node/wiki/Node-overview">⬅️</a>
-</div>
-<div align="right">
 <a href="https://github.com/AuroralH2020/auroral-node/wiki/Node-installation">➡️</a>
 </div>
