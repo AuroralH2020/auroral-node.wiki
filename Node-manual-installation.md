@@ -3,6 +3,12 @@ The node can be configured and run following the instructions below:
 
 Docker-compose is the preferred deployment method
 
+**CURRENTLY NOT POSSIBLE**
+
+The manual installation support is not available at the moment, more comprehensive instructions will be made available once all the node components are developed.
+
+### Old instructions
+
 1. Create new *Access Point* in AURORAL neighborhood manager, Access Point section. An Access Point is an AURORAL node identity.
 2. Create your *.env* configuration file based on *env.example*.
    -  Create .env file in the root directory and add:
@@ -23,6 +29,5 @@ Docker-compose is the preferred deployment method
 
 <div align="right">
 <a href="https://github.com/AuroralH2020/auroral-node/wiki/Node-script-installation">⬅️</a>
-<div align="right">
 <a href="https://github.com/AuroralH2020/auroral-node/wiki/Node-configuration">➡️</a>
 </div>
